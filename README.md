@@ -39,10 +39,10 @@ Improved version of the default Aseprite dark theme with some personal adjustmen
 - Fix inconsistent arrow sizing (the downward facing arrow was larger than the others and the standby state had an inconsistent shadow).
 - Made all area borders consistent (I honestly have no idea why there's like three unique styles in the default theme).
 
-
 ### Personal Preference
 
 - Made the focused button border appear on the outline instead of inside the button (it is no longer 2009, we are better than windows 95 button styles).
 - Changed the folder group icon to a disclosure triangle (I kept confusing the closed and open folder icons at small scales).
+- Switched the layer visibility icons to the old style with a slightly more stylized eye (purely because imo it looks better).
 - Made the home tab icon look a bit less disproportionate (doors are Not that tall).
 - Improve user data icon to be more visible (the attempt at a hamburger icon really wasn't doing it for me).
