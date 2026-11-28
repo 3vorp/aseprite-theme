@@ -35,14 +35,15 @@ Improved version of the default Aseprite dark theme with some personal adjustmen
 ### Consistency
 
 - Slightly rounded modal dialog box outlines to match the overall border radii used throughout the app more closely.
-- Made the close tab hover effect consistent with other hover effects throughout the app (the default theme uses this weird antialiased transparency mask).
+- Use slim scrollbar design everywhere (more consistent with like every operating system).
+- Made all container borders consistent (I honestly have no idea why there's like three unique styles in the default theme).
 - Fix inconsistent arrow sizing (the downward facing arrow was larger than the others and the standby state had an inconsistent shadow).
-- Made all area borders consistent (I honestly have no idea why there's like three unique styles in the default theme).
+- Made the close tab hover effect consistent with other hover effects throughout the app (the default theme uses this weird antialiased transparency mask).
 
 ### Personal Preference
 
-- Made the focused button border appear on the outline instead of inside the button (it is no longer 2009, we are better than windows 95 button styles).
-- Changed the folder group icon to a disclosure triangle (I kept confusing the closed and open folder icons at small scales).
-- Switched the layer visibility icons to the old style with a slightly more stylized eye (purely because imo it looks better).
+- Made the focused button border appear around the outline instead of inside the button (it is no longer 2009, we are better than windows 95 button styles).
+- Changed the folder group icon to a disclosure triangle (it's very easy to confuse the closed and open folder icons at small scales).
+- Switched the layer visibility icons to the old style with a slightly more stylized eye (purely because it looks better).
 - Made the home tab icon look a bit less disproportionate (doors are Not that tall).
 - Improve user data icon to be more visible (the attempt at a hamburger icon really wasn't doing it for me).

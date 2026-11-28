@@ -11,7 +11,7 @@
         <font id="mini" file="evorp_font.png" type="spritesheet"/>
     </fonts>
     <dimensions>
-        <dim id="scrollbar_size" value="12"/>
+        <dim id="scrollbar_size" value="6"/>
         <dim id="mini_scrollbar_size" value="6"/>
         <dim id="tabs_width" value="80"/>
         <dim id="tabs_height" value="17"/>
@@ -243,12 +243,10 @@
         <part id="colorbar_3" x="16" y="208" w1="5" w2="6" w3="5" h1="5" h2="6" h3="5"/>
         <part id="colorbar_selection_hot" x="0" y="224" w1="5" w2="6" w3="5" h1="5" h2="6" h3="5"/>
         <part id="colorbar_selection" x="16" y="224" w1="5" w2="6" w3="5" h1="5" h2="6" h3="5"/>
-        <part id="scrollbar_bg" x="64" y="144" w1="5" w2="6" w3="5" h1="5" h2="6" h3="5"/>
-        <part id="scrollbar_thumb" x="64" y="160" w1="5" w2="6" w3="5" h1="5" h2="6" h3="5"/>
-        <part id="mini_scrollbar_bg" x="64" y="176" w1="3" w2="2" w3="3" h1="3" h2="2" h3="3"/>
-        <part id="mini_scrollbar_thumb" x="72" y="176" w1="3" w2="2" w3="3" h1="3" h2="2" h3="3"/>
-        <part id="mini_scrollbar_bg_hot" x="64" y="184" w1="3" w2="2" w3="3" h1="3" h2="2" h3="3"/>
-        <part id="mini_scrollbar_thumb_hot" x="72" y="184" w1="3" w2="2" w3="3" h1="3" h2="2" h3="3"/>
+        <part id="scrollbar_bg" x="64" y="176" w1="3" w2="2" w3="3" h1="3" h2="2" h3="3"/>
+        <part id="scrollbar_thumb" x="72" y="176" w1="3" w2="2" w3="3" h1="3" h2="2" h3="3"/>
+        <part id="scrollbar_bg_hot" x="64" y="184" w1="3" w2="2" w3="3" h1="3" h2="2" h3="3"/>
+        <part id="scrollbar_thumb_hot" x="72" y="184" w1="3" w2="2" w3="3" h1="3" h2="2" h3="3"/>
         <part id="transparent_scrollbar_bg" x="64" y="192" w1="3" w2="2" w3="3" h1="3" h2="2" h3="3"/>
         <part id="transparent_scrollbar_thumb" x="72" y="192" w1="3" w2="2" w3="3" h1="3" h2="2" h3="3"/>
         <part id="transparent_scrollbar_bg_hot" x="64" y="200" w1="3" w2="2" w3="3" h1="3" h2="2" h3="3"/>
@@ -805,17 +803,19 @@
         </style>
         <style id="scrollbar">
             <background part="scrollbar_bg"/>
+            <background part="scrollbar_bg_hot" state="mouse"/>
         </style>
         <style id="scrollbar_thumb">
             <background part="scrollbar_thumb"/>
+            <background part="scrollbar_thumb_hot" state="mouse"/>
         </style>
         <style id="mini_scrollbar">
-            <background part="mini_scrollbar_bg"/>
-            <background part="mini_scrollbar_bg_hot" state="mouse"/>
+            <background part="scrollbar_bg"/>
+            <background part="scrollbar_bg_hot" state="mouse"/>
         </style>
         <style id="mini_scrollbar_thumb">
-            <background part="mini_scrollbar_thumb"/>
-            <background part="mini_scrollbar_thumb_hot" state="mouse"/>
+            <background part="scrollbar_thumb"/>
+            <background part="scrollbar_thumb_hot" state="mouse"/>
         </style>
         <style id="transparent_scrollbar">
             <background part="transparent_scrollbar_bg"/>
