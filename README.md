@@ -48,3 +48,4 @@ Improved version of the default Aseprite dark theme with some personal adjustmen
 - Switched the layer visibility icons to the old style with a slightly more stylized eye (purely because I think it looks better).
 - Made the home tab icon look a bit less disproportionate (doors are Not that tall).
 - Improve user data icon to be more visible (the attempt at a hamburger icon really wasn't doing it for me).
+- Changed palette resize icon to a real grip (the drag handle looked way too close to a pause button for comfort).
