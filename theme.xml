@@ -281,8 +281,8 @@
         <part id="drop_down_button_left_selected" x="64" y="48" w1="3" w2="2" w3="3" h1="4" h2="6" h3="6"/>
         <part id="drop_down_button_right_normal" x="56" y="32" w1="2" w2="1" w3="3" h1="4" h2="6" h3="6"/>
         <part id="drop_down_button_right_hot" x="72" y="32" w1="2" w2="1" w3="3" h1="4" h2="6" h3="6"/>
-        <part id="drop_down_button_right_focused" x="55" y="48" w1="2" w2="2" w3="3" h1="4" h2="6" h3="6"/>
-        <part id="drop_down_button_right_selected" x="71" y="48" w1="2" w2="2" w3="3" h1="4" h2="6" h3="6"/>
+        <part id="drop_down_button_right_focused" x="56" y="48" w1="2" w2="1" w3="3" h1="4" h2="6" h3="6"/>
+        <part id="drop_down_button_right_selected" x="72" y="48" w1="2" w2="1" w3="3" h1="4" h2="6" h3="6"/>
         <part id="transformation_handle" x="208" y="144" w="5" h="5"/>
         <part id="pivot_handle" x="224" y="144" w="9" h="9"/>
         <part id="timeline_none" x="228" y="0" w1="2" w2="8" w3="2" h1="2" h2="8" h3="2"/>
@@ -684,7 +684,7 @@
         <style id="mini_button" extends="button" padding-top="1" border="3" border-bottom="5">
             <background-border part="buttonset_item_normal"/>
             <background-border part="buttonset_item_hot" state="mouse"/>
-            <background-border part="buttonset_item_hot" state="focus"/>
+            <background-border part="buttonset_item_focused" state="focus"/>
             <background-border part="buttonset_item_pushed" state="selected"/>
             <text color="button_normal_text"/>
             <text color="button_hot_text" state="mouse"/>

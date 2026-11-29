@@ -26,24 +26,26 @@ Improved version of the default Aseprite dark theme with some personal adjustmen
 - Overhaul font to have a more consistent x-height, more distinct characters, and cleaner punctuation. May be updated more in the future.
 - Completely replaced the Aseprite Mini font with the regular one in all cases (the mini font is horrendously illegible and it's practically the same size as the much better regular font anyways).
 
-### Cleaner UI
+### Improved UI
 
 - Made dividers solid instead of dashed (the dashed borders intersect weirdly with corners and cause a lot of visual noise).
 - Removed background from icon buttons on title bars (the windows xp-era button styles really weren't doing it for me).
 - Brightened the scrollbar up a bit and made the gutters Not solid black (this is a bit janky because of how Aseprite maps each UI element but whatever).
+- Use slim scrollbar design everywhere (more consistent with like every operating system).
+- Made the focused button border appear around the outline instead of inside the button (it is no longer 2009, we are better than windows 95 button styles).
+- Made selected tabs/buttons more visible.
 
 ### Consistency
 
 - Slightly rounded modal dialog box outlines to match the overall border radii used throughout the app more closely.
-- Replaced color mode icons when creating a new sprite with a more consistent set with similar shapes and colors.
-- Use slim scrollbar design everywhere (more consistent with like every operating system).
 - Made all container borders consistent (I honestly have no idea why there's like three unique styles in the default theme).
 - Fix inconsistent arrow sizing (the downward facing arrow was larger than the others and the standby state had an inconsistent shadow).
 - Made the close tab hover effect consistent with other hover effects throughout the app (the default theme uses this weird antialiased transparency mask).
+- Fix tabs and buttons using subtly different styles.
 
 ### Personal Preference
 
-- Made the focused button border appear around the outline instead of inside the button (it is no longer 2009, we are better than windows 95 button styles).
+- Replaced color mode icons when creating a new sprite with a more consistent set with similar shapes and colors.
 - Changed the folder group icon to a disclosure triangle (it's very easy to confuse the closed and open folder icons at small scales).
 - Switched the layer visibility icons to the old style with a slightly more stylized eye (purely because I think it looks better).
 - Made the home tab icon look a bit less disproportionate (doors are Not that tall).
